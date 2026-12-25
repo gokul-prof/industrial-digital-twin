@@ -1,0 +1,53 @@
+{
+  "data": "synthetic (simulator generated); not validated on real machinery",
+  "rows": 305395,
+  "horizon_hours": 48.0,
+  "failure": {
+    "selected": "RandomForest",
+    "selection_rule": "highest validation F1",
+    "models": {
+      "RandomForest": {
+        "validation": {
+          "accuracy": 0.9775210739931315,
+          "precision": 0.9113924050632911,
+          "recall": 0.7511177347242921,
+          "f1": 0.8235294117647058,
+          "roc_auc": 0.9921499290192181
+        },
+        "test": {
+          "accuracy": 0.9813816343723674,
+          "precision": 0.8913362701908958,
+          "recall": 0.8050397877984085,
+          "f1": 0.845993031358885,
+          "roc_auc": 0.9942407436218781
+        }
+      },
+      "XGBoost": {
+        "validation": {
+          "accuracy": 0.9771047975855969,
+          "precision": 0.9005328596802842,
+          "recall": 0.7555886736214605,
+          "f1": 0.8217179902755267,
+          "roc_auc": 0.9924328850611547
+        },
+        "test": {
+          "accuracy": 0.9812973883740522,
+          "precision": 0.8810888252148997,
+          "recall": 0.8156498673740054,
+          "f1": 0.8471074380165289,
+          "roc_auc": 0.9941838323233267
+        }
+      }
+    }
+  },
+  "anomaly": {
+    "injected_fault_detection_rate": 1.0,
+    "false_positive_rate_healthy": 0.01007853997366868
+  },
+  "rul": {
+    "mae_hours": 29.32012939453125,
+    "rmse_hours": 48.32485389430836,
+    "mae_hours_last_150h": 30.401691436767578,
+    "target": "min(hours until degradation reaches 1.0, 400)"
+  }
+}

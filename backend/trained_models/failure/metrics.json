@@ -1,0 +1,84 @@
+{
+  "task": "failure",
+  "dataset_key": "AI4I",
+  "dataset_source": "ai4i2020.csv",
+  "rows_total": 10000,
+  "train_rows": 8000,
+  "test_rows": 2000,
+  "class_balance": {
+    "no_failure": 9661,
+    "failure": 339
+  },
+  "feature_columns": [
+    "product_type",
+    "air_temperature",
+    "process_temperature",
+    "rotational_speed",
+    "torque",
+    "tool_wear"
+  ],
+  "excluded_leakage_columns": [
+    "UDI",
+    "Product ID",
+    "TWF",
+    "HDF",
+    "PWF",
+    "OSF",
+    "RNF"
+  ],
+  "selected_model": "XGBoost",
+  "selection_rule": "Highest test F1 score (tie-break: ROC-AUC)",
+  "models": {
+    "RandomForest": {
+      "accuracy": 0.9705,
+      "precision": 0.5483870967741935,
+      "recall": 0.75,
+      "f1": 0.6335403726708074,
+      "roc_auc": 0.9639165448788211,
+      "confusion_matrix": [
+        [
+          1890,
+          42
+        ],
+        [
+          17,
+          51
+        ]
+      ],
+      "confusion_labels": [
+        "No Failure (0)",
+        "Failure (1)"
+      ]
+    },
+    "XGBoost": {
+      "accuracy": 0.9805,
+      "precision": 0.6933333333333334,
+      "recall": 0.7647058823529411,
+      "f1": 0.7272727272727273,
+      "roc_auc": 0.9754064669345999,
+      "confusion_matrix": [
+        [
+          1909,
+          23
+        ],
+        [
+          16,
+          52
+        ]
+      ],
+      "confusion_labels": [
+        "No Failure (0)",
+        "Failure (1)"
+      ]
+    }
+  },
+  "feature_importances": {
+    "product_type": 0.06221,
+    "air_temperature": 0.09832,
+    "process_temperature": 0.0732,
+    "rotational_speed": 0.30381,
+    "torque": 0.26948,
+    "tool_wear": 0.19297
+  },
+  "trained_at": "2026-12-23T08:34:37.572521Z"
+}

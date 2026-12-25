@@ -1,0 +1,522 @@
+{
+  "task": "rul",
+  "model_name": "LSTM",
+  "dataset_key": "NASA_CMAPSS",
+  "dataset_source": "FD001",
+  "rul_unit": "cycles",
+  "rul_cap_cycles": 125,
+  "sequence_length": 30,
+  "feature_count": 17,
+  "train_sequences": 15332,
+  "val_sequences": 2399,
+  "test_engines": 100,
+  "epochs_completed": 8,
+  "mae_cycles": 10.386733055114746,
+  "rmse_cycles": 14.167282689482516,
+  "mae_cycles_uncapped": 11.456733703613281,
+  "rmse_cycles_uncapped": 15.622824067240131,
+  "target_definition": "min(max_cycle - time_in_cycles, 125) cycles",
+  "test_predictions": [
+    {
+      "unit_number": 1,
+      "actual_rul_cycles": 112.0,
+      "predicted_rul_cycles": 117.2
+    },
+    {
+      "unit_number": 2,
+      "actual_rul_cycles": 98.0,
+      "predicted_rul_cycles": 119.9
+    },
+    {
+      "unit_number": 3,
+      "actual_rul_cycles": 69.0,
+      "predicted_rul_cycles": 57.4
+    },
+    {
+      "unit_number": 4,
+      "actual_rul_cycles": 82.0,
+      "predicted_rul_cycles": 86.4
+    },
+    {
+      "unit_number": 5,
+      "actual_rul_cycles": 91.0,
+      "predicted_rul_cycles": 90.9
+    },
+    {
+      "unit_number": 6,
+      "actual_rul_cycles": 93.0,
+      "predicted_rul_cycles": 114.3
+    },
+    {
+      "unit_number": 7,
+      "actual_rul_cycles": 91.0,
+      "predicted_rul_cycles": 94.8
+    },
+    {
+      "unit_number": 8,
+      "actual_rul_cycles": 95.0,
+      "predicted_rul_cycles": 88.0
+    },
+    {
+      "unit_number": 9,
+      "actual_rul_cycles": 111.0,
+      "predicted_rul_cycles": 119.2
+    },
+    {
+      "unit_number": 10,
+      "actual_rul_cycles": 96.0,
+      "predicted_rul_cycles": 98.8
+    },
+    {
+      "unit_number": 11,
+      "actual_rul_cycles": 97.0,
+      "predicted_rul_cycles": 87.6
+    },
+    {
+      "unit_number": 12,
+      "actual_rul_cycles": 124.0,
+      "predicted_rul_cycles": 92.0
+    },
+    {
+      "unit_number": 13,
+      "actual_rul_cycles": 95.0,
+      "predicted_rul_cycles": 77.5
+    },
+    {
+      "unit_number": 14,
+      "actual_rul_cycles": 107.0,
+      "predicted_rul_cycles": 118.4
+    },
+    {
+      "unit_number": 15,
+      "actual_rul_cycles": 83.0,
+      "predicted_rul_cycles": 95.8
+    },
+    {
+      "unit_number": 16,
+      "actual_rul_cycles": 84.0,
+      "predicted_rul_cycles": 90.7
+    },
+    {
+      "unit_number": 17,
+      "actual_rul_cycles": 50.0,
+      "predicted_rul_cycles": 54.3
+    },
+    {
+      "unit_number": 18,
+      "actual_rul_cycles": 28.0,
+      "predicted_rul_cycles": 28.1
+    },
+    {
+      "unit_number": 19,
+      "actual_rul_cycles": 87.0,
+      "predicted_rul_cycles": 84.6
+    },
+    {
+      "unit_number": 20,
+      "actual_rul_cycles": 16.0,
+      "predicted_rul_cycles": 14.4
+    },
+    {
+      "unit_number": 21,
+      "actual_rul_cycles": 57.0,
+      "predicted_rul_cycles": 73.4
+    },
+    {
+      "unit_number": 22,
+      "actual_rul_cycles": 111.0,
+      "predicted_rul_cycles": 120.3
+    },
+    {
+      "unit_number": 23,
+      "actual_rul_cycles": 113.0,
+      "predicted_rul_cycles": 119.7
+    },
+    {
+      "unit_number": 24,
+      "actual_rul_cycles": 20.0,
+      "predicted_rul_cycles": 20.4
+    },
+    {
+      "unit_number": 25,
+      "actual_rul_cycles": 145.0,
+      "predicted_rul_cycles": 101.7
+    },
+    {
+      "unit_number": 26,
+      "actual_rul_cycles": 119.0,
+      "predicted_rul_cycles": 114.2
+    },
+    {
+      "unit_number": 27,
+      "actual_rul_cycles": 66.0,
+      "predicted_rul_cycles": 90.7
+    },
+    {
+      "unit_number": 28,
+      "actual_rul_cycles": 97.0,
+      "predicted_rul_cycles": 118.2
+    },
+    {
+      "unit_number": 29,
+      "actual_rul_cycles": 90.0,
+      "predicted_rul_cycles": 114.8
+    },
+    {
+      "unit_number": 30,
+      "actual_rul_cycles": 115.0,
+      "predicted_rul_cycles": 109.6
+    },
+    {
+      "unit_number": 31,
+      "actual_rul_cycles": 8.0,
+      "predicted_rul_cycles": 10.5
+    },
+    {
+      "unit_number": 32,
+      "actual_rul_cycles": 48.0,
+      "predicted_rul_cycles": 54.9
+    },
+    {
+      "unit_number": 33,
+      "actual_rul_cycles": 106.0,
+      "predicted_rul_cycles": 118.4
+    },
+    {
+      "unit_number": 34,
+      "actual_rul_cycles": 7.0,
+      "predicted_rul_cycles": 7.4
+    },
+    {
+      "unit_number": 35,
+      "actual_rul_cycles": 11.0,
+      "predicted_rul_cycles": 10.9
+    },
+    {
+      "unit_number": 36,
+      "actual_rul_cycles": 19.0,
+      "predicted_rul_cycles": 25.6
+    },
+    {
+      "unit_number": 37,
+      "actual_rul_cycles": 21.0,
+      "predicted_rul_cycles": 24.4
+    },
+    {
+      "unit_number": 38,
+      "actual_rul_cycles": 50.0,
+      "predicted_rul_cycles": 60.3
+    },
+    {
+      "unit_number": 39,
+      "actual_rul_cycles": 142.0,
+      "predicted_rul_cycles": 120.3
+    },
+    {
+      "unit_number": 40,
+      "actual_rul_cycles": 28.0,
+      "predicted_rul_cycles": 30.5
+    },
+    {
+      "unit_number": 41,
+      "actual_rul_cycles": 18.0,
+      "predicted_rul_cycles": 20.4
+    },
+    {
+      "unit_number": 42,
+      "actual_rul_cycles": 10.0,
+      "predicted_rul_cycles": 9.5
+    },
+    {
+      "unit_number": 43,
+      "actual_rul_cycles": 59.0,
+      "predicted_rul_cycles": 49.7
+    },
+    {
+      "unit_number": 44,
+      "actual_rul_cycles": 109.0,
+      "predicted_rul_cycles": 115.4
+    },
+    {
+      "unit_number": 45,
+      "actual_rul_cycles": 114.0,
+      "predicted_rul_cycles": 95.5
+    },
+    {
+      "unit_number": 46,
+      "actual_rul_cycles": 47.0,
+      "predicted_rul_cycles": 42.3
+    },
+    {
+      "unit_number": 47,
+      "actual_rul_cycles": 135.0,
+      "predicted_rul_cycles": 104.2
+    },
+    {
+      "unit_number": 48,
+      "actual_rul_cycles": 92.0,
+      "predicted_rul_cycles": 111.6
+    },
+    {
+      "unit_number": 49,
+      "actual_rul_cycles": 21.0,
+      "predicted_rul_cycles": 16.6
+    },
+    {
+      "unit_number": 50,
+      "actual_rul_cycles": 79.0,
+      "predicted_rul_cycles": 75.3
+    },
+    {
+      "unit_number": 51,
+      "actual_rul_cycles": 114.0,
+      "predicted_rul_cycles": 118.8
+    },
+    {
+      "unit_number": 52,
+      "actual_rul_cycles": 29.0,
+      "predicted_rul_cycles": 36.0
+    },
+    {
+      "unit_number": 53,
+      "actual_rul_cycles": 26.0,
+      "predicted_rul_cycles": 36.1
+    },
+    {
+      "unit_number": 54,
+      "actual_rul_cycles": 97.0,
+      "predicted_rul_cycles": 120.3
+    },
+    {
+      "unit_number": 55,
+      "actual_rul_cycles": 137.0,
+      "predicted_rul_cycles": 113.8
+    },
+    {
+      "unit_number": 56,
+      "actual_rul_cycles": 15.0,
+      "predicted_rul_cycles": 12.4
+    },
+    {
+      "unit_number": 57,
+      "actual_rul_cycles": 103.0,
+      "predicted_rul_cycles": 110.8
+    },
+    {
+      "unit_number": 58,
+      "actual_rul_cycles": 37.0,
+      "predicted_rul_cycles": 44.2
+    },
+    {
+      "unit_number": 59,
+      "actual_rul_cycles": 114.0,
+      "predicted_rul_cycles": 119.6
+    },
+    {
+      "unit_number": 60,
+      "actual_rul_cycles": 100.0,
+      "predicted_rul_cycles": 114.4
+    },
+    {
+      "unit_number": 61,
+      "actual_rul_cycles": 21.0,
+      "predicted_rul_cycles": 21.5
+    },
+    {
+      "unit_number": 62,
+      "actual_rul_cycles": 54.0,
+      "predicted_rul_cycles": 48.5
+    },
+    {
+      "unit_number": 63,
+      "actual_rul_cycles": 72.0,
+      "predicted_rul_cycles": 88.4
+    },
+    {
+      "unit_number": 64,
+      "actual_rul_cycles": 28.0,
+      "predicted_rul_cycles": 30.0
+    },
+    {
+      "unit_number": 65,
+      "actual_rul_cycles": 128.0,
+      "predicted_rul_cycles": 120.3
+    },
+    {
+      "unit_number": 66,
+      "actual_rul_cycles": 14.0,
+      "predicted_rul_cycles": 16.5
+    },
+    {
+      "unit_number": 67,
+      "actual_rul_cycles": 77.0,
+      "predicted_rul_cycles": 119.3
+    },
+    {
+      "unit_number": 68,
+      "actual_rul_cycles": 8.0,
+      "predicted_rul_cycles": 10.2
+    },
+    {
+      "unit_number": 69,
+      "actual_rul_cycles": 121.0,
+      "predicted_rul_cycles": 119.8
+    },
+    {
+      "unit_number": 70,
+      "actual_rul_cycles": 94.0,
+      "predicted_rul_cycles": 110.0
+    },
+    {
+      "unit_number": 71,
+      "actual_rul_cycles": 118.0,
+      "predicted_rul_cycles": 101.4
+    },
+    {
+      "unit_number": 72,
+      "actual_rul_cycles": 50.0,
+      "predicted_rul_cycles": 69.0
+    },
+    {
+      "unit_number": 73,
+      "actual_rul_cycles": 131.0,
+      "predicted_rul_cycles": 91.8
+    },
+    {
+      "unit_number": 74,
+      "actual_rul_cycles": 126.0,
+      "predicted_rul_cycles": 109.9
+    },
+    {
+      "unit_number": 75,
+      "actual_rul_cycles": 113.0,
+      "predicted_rul_cycles": 115.2
+    },
+    {
+      "unit_number": 76,
+      "actual_rul_cycles": 10.0,
+      "predicted_rul_cycles": 8.7
+    },
+    {
+      "unit_number": 77,
+      "actual_rul_cycles": 34.0,
+      "predicted_rul_cycles": 22.9
+    },
+    {
+      "unit_number": 78,
+      "actual_rul_cycles": 107.0,
+      "predicted_rul_cycles": 120.4
+    },
+    {
+      "unit_number": 79,
+      "actual_rul_cycles": 63.0,
+      "predicted_rul_cycles": 77.1
+    },
+    {
+      "unit_number": 80,
+      "actual_rul_cycles": 90.0,
+      "predicted_rul_cycles": 114.0
+    },
+    {
+      "unit_number": 81,
+      "actual_rul_cycles": 8.0,
+      "predicted_rul_cycles": 7.3
+    },
+    {
+      "unit_number": 82,
+      "actual_rul_cycles": 9.0,
+      "predicted_rul_cycles": 9.8
+    },
+    {
+      "unit_number": 83,
+      "actual_rul_cycles": 137.0,
+      "predicted_rul_cycles": 120.1
+    },
+    {
+      "unit_number": 84,
+      "actual_rul_cycles": 58.0,
+      "predicted_rul_cycles": 88.7
+    },
+    {
+      "unit_number": 85,
+      "actual_rul_cycles": 118.0,
+      "predicted_rul_cycles": 120.0
+    },
+    {
+      "unit_number": 86,
+      "actual_rul_cycles": 89.0,
+      "predicted_rul_cycles": 117.2
+    },
+    {
+      "unit_number": 87,
+      "actual_rul_cycles": 116.0,
+      "predicted_rul_cycles": 119.3
+    },
+    {
+      "unit_number": 88,
+      "actual_rul_cycles": 115.0,
+      "predicted_rul_cycles": 116.7
+    },
+    {
+      "unit_number": 89,
+      "actual_rul_cycles": 136.0,
+      "predicted_rul_cycles": 117.1
+    },
+    {
+      "unit_number": 90,
+      "actual_rul_cycles": 28.0,
+      "predicted_rul_cycles": 35.8
+    },
+    {
+      "unit_number": 91,
+      "actual_rul_cycles": 38.0,
+      "predicted_rul_cycles": 23.7
+    },
+    {
+      "unit_number": 92,
+      "actual_rul_cycles": 20.0,
+      "predicted_rul_cycles": 21.8
+    },
+    {
+      "unit_number": 93,
+      "actual_rul_cycles": 85.0,
+      "predicted_rul_cycles": 47.4
+    },
+    {
+      "unit_number": 94,
+      "actual_rul_cycles": 55.0,
+      "predicted_rul_cycles": 84.7
+    },
+    {
+      "unit_number": 95,
+      "actual_rul_cycles": 128.0,
+      "predicted_rul_cycles": 88.5
+    },
+    {
+      "unit_number": 96,
+      "actual_rul_cycles": 137.0,
+      "predicted_rul_cycles": 116.9
+    },
+    {
+      "unit_number": 97,
+      "actual_rul_cycles": 82.0,
+      "predicted_rul_cycles": 91.3
+    },
+    {
+      "unit_number": 98,
+      "actual_rul_cycles": 59.0,
+      "predicted_rul_cycles": 67.5
+    },
+    {
+      "unit_number": 99,
+      "actual_rul_cycles": 117.0,
+      "predicted_rul_cycles": 120.3
+    },
+    {
+      "unit_number": 100,
+      "actual_rul_cycles": 20.0,
+      "predicted_rul_cycles": 17.5
+    }
+  ],
+  "trained_at": "2026-12-23T09:24:51.215666Z"
+}

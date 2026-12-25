@@ -1,0 +1,2678 @@
+{
+  "task": "anomaly",
+  "model_name": "IsolationForest",
+  "dataset_key": "NASA_IMS",
+  "dataset_source": "2nd_test",
+  "records_total": 984,
+  "healthy_baseline_records": 492,
+  "feature_count": 32,
+  "feature_columns": [
+    "ch1_mean",
+    "ch1_std",
+    "ch1_rms",
+    "ch1_kurtosis",
+    "ch1_skewness",
+    "ch1_peak_to_peak",
+    "ch1_max",
+    "ch1_min",
+    "ch2_mean",
+    "ch2_std",
+    "ch2_rms",
+    "ch2_kurtosis",
+    "ch2_skewness",
+    "ch2_peak_to_peak",
+    "ch2_max",
+    "ch2_min",
+    "ch3_mean",
+    "ch3_std",
+    "ch3_rms",
+    "ch3_kurtosis",
+    "ch3_skewness",
+    "ch3_peak_to_peak",
+    "ch3_max",
+    "ch3_min",
+    "ch4_mean",
+    "ch4_std",
+    "ch4_rms",
+    "ch4_kurtosis",
+    "ch4_skewness",
+    "ch4_peak_to_peak",
+    "ch4_max",
+    "ch4_min"
+  ],
+  "contamination": 0.03,
+  "total_anomalies_detected": 392,
+  "anomaly_rate_overall": 0.3983739837398374,
+  "anomaly_rate_baseline": 0.03048780487804878,
+  "anomaly_rate_late_stage": 1.0,
+  "score_min": 0.3778275537518246,
+  "score_max": 0.7543323338581895,
+  "score_mean": 0.5001151886272304,
+  "trend": [
+    {
+      "index": 0,
+      "file_name": "2004.02.12.10.32.39",
+      "score": 0.69445,
+      "is_anomaly": true,
+      "mean_rms": 0.082158,
+      "max_kurtosis": 6.2131
+    },
+    {
+      "index": 3,
+      "file_name": "2004.02.12.11.02.39",
+      "score": 0.71478,
+      "is_anomaly": true,
+      "mean_rms": 0.084786,
+      "max_kurtosis": 5.6828
+    },
+    {
+      "index": 6,
+      "file_name": "2004.02.12.11.32.39",
+      "score": 0.46495,
+      "is_anomaly": false,
+      "mean_rms": 0.084054,
+      "max_kurtosis": 4.822
+    },
+    {
+      "index": 9,
+      "file_name": "2004.02.12.12.02.39",
+      "score": 0.4556,
+      "is_anomaly": false,
+      "mean_rms": 0.083922,
+      "max_kurtosis": 4.4615
+    },
+    {
+      "index": 12,
+      "file_name": "2004.02.12.12.32.39",
+      "score": 0.43947,
+      "is_anomaly": false,
+      "mean_rms": 0.082724,
+      "max_kurtosis": 4.1545
+    },
+    {
+      "index": 15,
+      "file_name": "2004.02.12.13.02.39",
+      "score": 0.441,
+      "is_anomaly": false,
+      "mean_rms": 0.083585,
+      "max_kurtosis": 4.3683
+    },
+    {
+      "index": 18,
+      "file_name": "2004.02.12.13.32.39",
+      "score": 0.40924,
+      "is_anomaly": false,
+      "mean_rms": 0.083412,
+      "max_kurtosis": 4.1527
+    },
+    {
+      "index": 21,
+      "file_name": "2004.02.12.14.02.39",
+      "score": 0.43403,
+      "is_anomaly": false,
+      "mean_rms": 0.084276,
+      "max_kurtosis": 4.2867
+    },
+    {
+      "index": 24,
+      "file_name": "2004.02.12.14.32.39",
+      "score": 0.51144,
+      "is_anomaly": true,
+      "mean_rms": 0.085057,
+      "max_kurtosis": 4.3875
+    },
+    {
+      "index": 27,
+      "file_name": "2004.02.12.15.02.39",
+      "score": 0.44576,
+      "is_anomaly": false,
+      "mean_rms": 0.0839,
+      "max_kurtosis": 5.3156
+    },
+    {
+      "index": 30,
+      "file_name": "2004.02.12.15.32.39",
+      "score": 0.4188,
+      "is_anomaly": false,
+      "mean_rms": 0.083203,
+      "max_kurtosis": 3.9571
+    },
+    {
+      "index": 33,
+      "file_name": "2004.02.12.16.02.39",
+      "score": 0.43235,
+      "is_anomaly": false,
+      "mean_rms": 0.084497,
+      "max_kurtosis": 4.7143
+    },
+    {
+      "index": 36,
+      "file_name": "2004.02.12.16.32.39",
+      "score": 0.42327,
+      "is_anomaly": false,
+      "mean_rms": 0.083686,
+      "max_kurtosis": 4.3472
+    },
+    {
+      "index": 39,
+      "file_name": "2004.02.12.17.02.39",
+      "score": 0.49357,
+      "is_anomaly": true,
+      "mean_rms": 0.084674,
+      "max_kurtosis": 5.5799
+    },
+    {
+      "index": 42,
+      "file_name": "2004.02.12.17.32.39",
+      "score": 0.40619,
+      "is_anomaly": false,
+      "mean_rms": 0.082686,
+      "max_kurtosis": 4.1634
+    },
+    {
+      "index": 45,
+      "file_name": "2004.02.12.18.02.39",
+      "score": 0.41026,
+      "is_anomaly": false,
+      "mean_rms": 0.083008,
+      "max_kurtosis": 4.2873
+    },
+    {
+      "index": 48,
+      "file_name": "2004.02.12.18.32.39",
+      "score": 0.41061,
+      "is_anomaly": false,
+      "mean_rms": 0.083778,
+      "max_kurtosis": 3.9536
+    },
+    {
+      "index": 51,
+      "file_name": "2004.02.12.19.02.39",
+      "score": 0.44214,
+      "is_anomaly": false,
+      "mean_rms": 0.08359,
+      "max_kurtosis": 4.4895
+    },
+    {
+      "index": 54,
+      "file_name": "2004.02.12.19.32.39",
+      "score": 0.4128,
+      "is_anomaly": false,
+      "mean_rms": 0.082762,
+      "max_kurtosis": 4.3981
+    },
+    {
+      "index": 57,
+      "file_name": "2004.02.12.20.02.39",
+      "score": 0.42856,
+      "is_anomaly": false,
+      "mean_rms": 0.082456,
+      "max_kurtosis": 4.3988
+    },
+    {
+      "index": 60,
+      "file_name": "2004.02.12.20.32.39",
+      "score": 0.48624,
+      "is_anomaly": false,
+      "mean_rms": 0.08405,
+      "max_kurtosis": 5.7951
+    },
+    {
+      "index": 63,
+      "file_name": "2004.02.12.21.02.39",
+      "score": 0.40522,
+      "is_anomaly": false,
+      "mean_rms": 0.082684,
+      "max_kurtosis": 4.2396
+    },
+    {
+      "index": 66,
+      "file_name": "2004.02.12.21.32.39",
+      "score": 0.42231,
+      "is_anomaly": false,
+      "mean_rms": 0.083271,
+      "max_kurtosis": 4.2222
+    },
+    {
+      "index": 69,
+      "file_name": "2004.02.12.22.02.39",
+      "score": 0.43791,
+      "is_anomaly": false,
+      "mean_rms": 0.083259,
+      "max_kurtosis": 4.5792
+    },
+    {
+      "index": 72,
+      "file_name": "2004.02.12.22.32.39",
+      "score": 0.48262,
+      "is_anomaly": false,
+      "mean_rms": 0.083499,
+      "max_kurtosis": 4.2466
+    },
+    {
+      "index": 75,
+      "file_name": "2004.02.12.23.02.39",
+      "score": 0.40778,
+      "is_anomaly": false,
+      "mean_rms": 0.082718,
+      "max_kurtosis": 4.3361
+    },
+    {
+      "index": 78,
+      "file_name": "2004.02.12.23.32.39",
+      "score": 0.39041,
+      "is_anomaly": false,
+      "mean_rms": 0.081498,
+      "max_kurtosis": 4.364
+    },
+    {
+      "index": 81,
+      "file_name": "2004.02.13.00.02.39",
+      "score": 0.42547,
+      "is_anomaly": false,
+      "mean_rms": 0.081878,
+      "max_kurtosis": 4.2116
+    },
+    {
+      "index": 84,
+      "file_name": "2004.02.13.00.32.39",
+      "score": 0.41849,
+      "is_anomaly": false,
+      "mean_rms": 0.082505,
+      "max_kurtosis": 4.451
+    },
+    {
+      "index": 87,
+      "file_name": "2004.02.13.01.02.39",
+      "score": 0.40729,
+      "is_anomaly": false,
+      "mean_rms": 0.081601,
+      "max_kurtosis": 4.3816
+    },
+    {
+      "index": 90,
+      "file_name": "2004.02.13.01.32.39",
+      "score": 0.43641,
+      "is_anomaly": false,
+      "mean_rms": 0.083077,
+      "max_kurtosis": 4.2099
+    },
+    {
+      "index": 93,
+      "file_name": "2004.02.13.02.02.39",
+      "score": 0.41741,
+      "is_anomaly": false,
+      "mean_rms": 0.081991,
+      "max_kurtosis": 5.036
+    },
+    {
+      "index": 96,
+      "file_name": "2004.02.13.02.32.39",
+      "score": 0.42362,
+      "is_anomaly": false,
+      "mean_rms": 0.083276,
+      "max_kurtosis": 4.0838
+    },
+    {
+      "index": 99,
+      "file_name": "2004.02.13.03.02.39",
+      "score": 0.44182,
+      "is_anomaly": false,
+      "mean_rms": 0.08256,
+      "max_kurtosis": 5.4124
+    },
+    {
+      "index": 102,
+      "file_name": "2004.02.13.03.32.39",
+      "score": 0.43761,
+      "is_anomaly": false,
+      "mean_rms": 0.082842,
+      "max_kurtosis": 5.2451
+    },
+    {
+      "index": 105,
+      "file_name": "2004.02.13.04.02.39",
+      "score": 0.41618,
+      "is_anomaly": false,
+      "mean_rms": 0.083282,
+      "max_kurtosis": 4.1939
+    },
+    {
+      "index": 108,
+      "file_name": "2004.02.13.04.32.39",
+      "score": 0.41297,
+      "is_anomaly": false,
+      "mean_rms": 0.082151,
+      "max_kurtosis": 4.8875
+    },
+    {
+      "index": 111,
+      "file_name": "2004.02.13.05.02.39",
+      "score": 0.44015,
+      "is_anomaly": false,
+      "mean_rms": 0.081887,
+      "max_kurtosis": 5.0959
+    },
+    {
+      "index": 114,
+      "file_name": "2004.02.13.05.32.39",
+      "score": 0.39788,
+      "is_anomaly": false,
+      "mean_rms": 0.082318,
+      "max_kurtosis": 4.8255
+    },
+    {
+      "index": 117,
+      "file_name": "2004.02.13.06.02.39",
+      "score": 0.39907,
+      "is_anomaly": false,
+      "mean_rms": 0.083064,
+      "max_kurtosis": 4.1842
+    },
+    {
+      "index": 120,
+      "file_name": "2004.02.13.06.32.39",
+      "score": 0.41998,
+      "is_anomaly": false,
+      "mean_rms": 0.082445,
+      "max_kurtosis": 4.744
+    },
+    {
+      "index": 123,
+      "file_name": "2004.02.13.07.02.39",
+      "score": 0.39884,
+      "is_anomaly": false,
+      "mean_rms": 0.083345,
+      "max_kurtosis": 4.2157
+    },
+    {
+      "index": 126,
+      "file_name": "2004.02.13.07.32.39",
+      "score": 0.42423,
+      "is_anomaly": false,
+      "mean_rms": 0.081648,
+      "max_kurtosis": 4.6667
+    },
+    {
+      "index": 129,
+      "file_name": "2004.02.13.08.02.39",
+      "score": 0.47116,
+      "is_anomaly": false,
+      "mean_rms": 0.08143,
+      "max_kurtosis": 4.9583
+    },
+    {
+      "index": 132,
+      "file_name": "2004.02.13.08.32.39",
+      "score": 0.40406,
+      "is_anomaly": false,
+      "mean_rms": 0.081867,
+      "max_kurtosis": 4.5033
+    },
+    {
+      "index": 135,
+      "file_name": "2004.02.13.09.02.39",
+      "score": 0.42755,
+      "is_anomaly": false,
+      "mean_rms": 0.083227,
+      "max_kurtosis": 4.5723
+    },
+    {
+      "index": 138,
+      "file_name": "2004.02.13.09.32.39",
+      "score": 0.43366,
+      "is_anomaly": false,
+      "mean_rms": 0.083548,
+      "max_kurtosis": 4.2694
+    },
+    {
+      "index": 141,
+      "file_name": "2004.02.13.10.02.39",
+      "score": 0.40141,
+      "is_anomaly": false,
+      "mean_rms": 0.083009,
+      "max_kurtosis": 4.6041
+    },
+    {
+      "index": 144,
+      "file_name": "2004.02.13.10.32.39",
+      "score": 0.42915,
+      "is_anomaly": false,
+      "mean_rms": 0.082327,
+      "max_kurtosis": 3.8965
+    },
+    {
+      "index": 147,
+      "file_name": "2004.02.13.11.02.39",
+      "score": 0.44163,
+      "is_anomaly": false,
+      "mean_rms": 0.082479,
+      "max_kurtosis": 4.4336
+    },
+    {
+      "index": 150,
+      "file_name": "2004.02.13.11.32.39",
+      "score": 0.41967,
+      "is_anomaly": false,
+      "mean_rms": 0.081432,
+      "max_kurtosis": 4.1097
+    },
+    {
+      "index": 153,
+      "file_name": "2004.02.13.12.02.39",
+      "score": 0.42011,
+      "is_anomaly": false,
+      "mean_rms": 0.083189,
+      "max_kurtosis": 4.6668
+    },
+    {
+      "index": 156,
+      "file_name": "2004.02.13.12.32.39",
+      "score": 0.48211,
+      "is_anomaly": false,
+      "mean_rms": 0.084235,
+      "max_kurtosis": 4.2172
+    },
+    {
+      "index": 159,
+      "file_name": "2004.02.13.13.02.39",
+      "score": 0.42989,
+      "is_anomaly": false,
+      "mean_rms": 0.082646,
+      "max_kurtosis": 5.435
+    },
+    {
+      "index": 162,
+      "file_name": "2004.02.13.13.32.39",
+      "score": 0.39629,
+      "is_anomaly": false,
+      "mean_rms": 0.081747,
+      "max_kurtosis": 4.8111
+    },
+    {
+      "index": 165,
+      "file_name": "2004.02.13.14.02.39",
+      "score": 0.43458,
+      "is_anomaly": false,
+      "mean_rms": 0.082041,
+      "max_kurtosis": 4.0649
+    },
+    {
+      "index": 168,
+      "file_name": "2004.02.13.14.32.39",
+      "score": 0.44831,
+      "is_anomaly": false,
+      "mean_rms": 0.082547,
+      "max_kurtosis": 3.6714
+    },
+    {
+      "index": 171,
+      "file_name": "2004.02.13.15.02.39",
+      "score": 0.41119,
+      "is_anomaly": false,
+      "mean_rms": 0.08242,
+      "max_kurtosis": 4.2361
+    },
+    {
+      "index": 174,
+      "file_name": "2004.02.13.15.32.39",
+      "score": 0.38171,
+      "is_anomaly": false,
+      "mean_rms": 0.081679,
+      "max_kurtosis": 4.2142
+    },
+    {
+      "index": 177,
+      "file_name": "2004.02.13.16.02.39",
+      "score": 0.42715,
+      "is_anomaly": false,
+      "mean_rms": 0.081421,
+      "max_kurtosis": 3.8742
+    },
+    {
+      "index": 180,
+      "file_name": "2004.02.13.16.32.39",
+      "score": 0.45457,
+      "is_anomaly": false,
+      "mean_rms": 0.081622,
+      "max_kurtosis": 4.3853
+    },
+    {
+      "index": 183,
+      "file_name": "2004.02.13.17.02.39",
+      "score": 0.44172,
+      "is_anomaly": false,
+      "mean_rms": 0.082736,
+      "max_kurtosis": 4.5406
+    },
+    {
+      "index": 186,
+      "file_name": "2004.02.13.17.32.39",
+      "score": 0.40608,
+      "is_anomaly": false,
+      "mean_rms": 0.083157,
+      "max_kurtosis": 4.8338
+    },
+    {
+      "index": 189,
+      "file_name": "2004.02.13.18.02.39",
+      "score": 0.41842,
+      "is_anomaly": false,
+      "mean_rms": 0.082118,
+      "max_kurtosis": 4.2305
+    },
+    {
+      "index": 192,
+      "file_name": "2004.02.13.18.32.39",
+      "score": 0.40541,
+      "is_anomaly": false,
+      "mean_rms": 0.082027,
+      "max_kurtosis": 4.499
+    },
+    {
+      "index": 195,
+      "file_name": "2004.02.13.19.02.39",
+      "score": 0.41545,
+      "is_anomaly": false,
+      "mean_rms": 0.082355,
+      "max_kurtosis": 4.0704
+    },
+    {
+      "index": 198,
+      "file_name": "2004.02.13.19.32.39",
+      "score": 0.43342,
+      "is_anomaly": false,
+      "mean_rms": 0.082221,
+      "max_kurtosis": 4.3116
+    },
+    {
+      "index": 201,
+      "file_name": "2004.02.13.20.02.39",
+      "score": 0.39618,
+      "is_anomaly": false,
+      "mean_rms": 0.081676,
+      "max_kurtosis": 3.9325
+    },
+    {
+      "index": 204,
+      "file_name": "2004.02.13.20.32.39",
+      "score": 0.43199,
+      "is_anomaly": false,
+      "mean_rms": 0.081424,
+      "max_kurtosis": 4.0792
+    },
+    {
+      "index": 207,
+      "file_name": "2004.02.13.21.02.39",
+      "score": 0.41341,
+      "is_anomaly": false,
+      "mean_rms": 0.082029,
+      "max_kurtosis": 4.3501
+    },
+    {
+      "index": 210,
+      "file_name": "2004.02.13.21.32.39",
+      "score": 0.41816,
+      "is_anomaly": false,
+      "mean_rms": 0.081041,
+      "max_kurtosis": 5.0474
+    },
+    {
+      "index": 213,
+      "file_name": "2004.02.13.22.02.39",
+      "score": 0.44375,
+      "is_anomaly": false,
+      "mean_rms": 0.08193,
+      "max_kurtosis": 5.7253
+    },
+    {
+      "index": 216,
+      "file_name": "2004.02.13.22.32.39",
+      "score": 0.4068,
+      "is_anomaly": false,
+      "mean_rms": 0.08199,
+      "max_kurtosis": 4.2336
+    },
+    {
+      "index": 219,
+      "file_name": "2004.02.13.23.02.39",
+      "score": 0.42584,
+      "is_anomaly": false,
+      "mean_rms": 0.082738,
+      "max_kurtosis": 4.1294
+    },
+    {
+      "index": 222,
+      "file_name": "2004.02.13.23.32.39",
+      "score": 0.44269,
+      "is_anomaly": false,
+      "mean_rms": 0.081664,
+      "max_kurtosis": 5.2208
+    },
+    {
+      "index": 225,
+      "file_name": "2004.02.14.00.02.39",
+      "score": 0.38154,
+      "is_anomaly": false,
+      "mean_rms": 0.081694,
+      "max_kurtosis": 4.2773
+    },
+    {
+      "index": 228,
+      "file_name": "2004.02.14.00.32.39",
+      "score": 0.39067,
+      "is_anomaly": false,
+      "mean_rms": 0.082162,
+      "max_kurtosis": 4.333
+    },
+    {
+      "index": 231,
+      "file_name": "2004.02.14.01.02.39",
+      "score": 0.42876,
+      "is_anomaly": false,
+      "mean_rms": 0.082759,
+      "max_kurtosis": 4.1247
+    },
+    {
+      "index": 234,
+      "file_name": "2004.02.14.01.32.39",
+      "score": 0.42347,
+      "is_anomaly": false,
+      "mean_rms": 0.081421,
+      "max_kurtosis": 5.3471
+    },
+    {
+      "index": 237,
+      "file_name": "2004.02.14.02.02.39",
+      "score": 0.42796,
+      "is_anomaly": false,
+      "mean_rms": 0.082122,
+      "max_kurtosis": 4.0566
+    },
+    {
+      "index": 240,
+      "file_name": "2004.02.14.02.32.39",
+      "score": 0.40784,
+      "is_anomaly": false,
+      "mean_rms": 0.081587,
+      "max_kurtosis": 4.0961
+    },
+    {
+      "index": 243,
+      "file_name": "2004.02.14.03.02.39",
+      "score": 0.41741,
+      "is_anomaly": false,
+      "mean_rms": 0.080564,
+      "max_kurtosis": 4.3164
+    },
+    {
+      "index": 246,
+      "file_name": "2004.02.14.03.32.39",
+      "score": 0.4179,
+      "is_anomaly": false,
+      "mean_rms": 0.082936,
+      "max_kurtosis": 4.5817
+    },
+    {
+      "index": 249,
+      "file_name": "2004.02.14.04.02.39",
+      "score": 0.42204,
+      "is_anomaly": false,
+      "mean_rms": 0.082173,
+      "max_kurtosis": 4.5579
+    },
+    {
+      "index": 252,
+      "file_name": "2004.02.14.04.32.39",
+      "score": 0.39982,
+      "is_anomaly": false,
+      "mean_rms": 0.082187,
+      "max_kurtosis": 3.816
+    },
+    {
+      "index": 255,
+      "file_name": "2004.02.14.05.02.39",
+      "score": 0.41635,
+      "is_anomaly": false,
+      "mean_rms": 0.082288,
+      "max_kurtosis": 4.0177
+    },
+    {
+      "index": 258,
+      "file_name": "2004.02.14.05.32.39",
+      "score": 0.4133,
+      "is_anomaly": false,
+      "mean_rms": 0.080682,
+      "max_kurtosis": 4.2606
+    },
+    {
+      "index": 261,
+      "file_name": "2004.02.14.06.02.39",
+      "score": 0.39695,
+      "is_anomaly": false,
+      "mean_rms": 0.081768,
+      "max_kurtosis": 4.4869
+    },
+    {
+      "index": 264,
+      "file_name": "2004.02.14.06.32.39",
+      "score": 0.43448,
+      "is_anomaly": false,
+      "mean_rms": 0.081832,
+      "max_kurtosis": 5.1876
+    },
+    {
+      "index": 267,
+      "file_name": "2004.02.14.07.02.39",
+      "score": 0.40132,
+      "is_anomaly": false,
+      "mean_rms": 0.082631,
+      "max_kurtosis": 4.8654
+    },
+    {
+      "index": 270,
+      "file_name": "2004.02.14.07.32.39",
+      "score": 0.39156,
+      "is_anomaly": false,
+      "mean_rms": 0.081581,
+      "max_kurtosis": 4.2767
+    },
+    {
+      "index": 273,
+      "file_name": "2004.02.14.08.02.39",
+      "score": 0.39023,
+      "is_anomaly": false,
+      "mean_rms": 0.08153,
+      "max_kurtosis": 4.4596
+    },
+    {
+      "index": 276,
+      "file_name": "2004.02.14.08.32.39",
+      "score": 0.41462,
+      "is_anomaly": false,
+      "mean_rms": 0.082491,
+      "max_kurtosis": 4.8781
+    },
+    {
+      "index": 279,
+      "file_name": "2004.02.14.09.02.39",
+      "score": 0.40675,
+      "is_anomaly": false,
+      "mean_rms": 0.080462,
+      "max_kurtosis": 4.3654
+    },
+    {
+      "index": 282,
+      "file_name": "2004.02.14.09.32.39",
+      "score": 0.45654,
+      "is_anomaly": false,
+      "mean_rms": 0.080798,
+      "max_kurtosis": 4.3994
+    },
+    {
+      "index": 285,
+      "file_name": "2004.02.14.10.02.39",
+      "score": 0.41543,
+      "is_anomaly": false,
+      "mean_rms": 0.080731,
+      "max_kurtosis": 5.2014
+    },
+    {
+      "index": 288,
+      "file_name": "2004.02.14.10.32.39",
+      "score": 0.43014,
+      "is_anomaly": false,
+      "mean_rms": 0.08225,
+      "max_kurtosis": 4.3733
+    },
+    {
+      "index": 291,
+      "file_name": "2004.02.14.11.02.39",
+      "score": 0.41361,
+      "is_anomaly": false,
+      "mean_rms": 0.081828,
+      "max_kurtosis": 4.3401
+    },
+    {
+      "index": 294,
+      "file_name": "2004.02.14.11.32.39",
+      "score": 0.39816,
+      "is_anomaly": false,
+      "mean_rms": 0.082276,
+      "max_kurtosis": 4.2147
+    },
+    {
+      "index": 297,
+      "file_name": "2004.02.14.12.02.39",
+      "score": 0.41676,
+      "is_anomaly": false,
+      "mean_rms": 0.083442,
+      "max_kurtosis": 4.1574
+    },
+    {
+      "index": 300,
+      "file_name": "2004.02.14.12.32.39",
+      "score": 0.42363,
+      "is_anomaly": false,
+      "mean_rms": 0.082633,
+      "max_kurtosis": 4.1414
+    },
+    {
+      "index": 303,
+      "file_name": "2004.02.14.13.02.39",
+      "score": 0.42756,
+      "is_anomaly": false,
+      "mean_rms": 0.081187,
+      "max_kurtosis": 4.0595
+    },
+    {
+      "index": 306,
+      "file_name": "2004.02.14.13.32.39",
+      "score": 0.40267,
+      "is_anomaly": false,
+      "mean_rms": 0.081336,
+      "max_kurtosis": 4.2168
+    },
+    {
+      "index": 309,
+      "file_name": "2004.02.14.14.02.39",
+      "score": 0.47879,
+      "is_anomaly": false,
+      "mean_rms": 0.081435,
+      "max_kurtosis": 4.8025
+    },
+    {
+      "index": 312,
+      "file_name": "2004.02.14.14.32.39",
+      "score": 0.44427,
+      "is_anomaly": false,
+      "mean_rms": 0.080485,
+      "max_kurtosis": 4.3632
+    },
+    {
+      "index": 315,
+      "file_name": "2004.02.14.15.02.39",
+      "score": 0.4202,
+      "is_anomaly": false,
+      "mean_rms": 0.081155,
+      "max_kurtosis": 5.27
+    },
+    {
+      "index": 318,
+      "file_name": "2004.02.14.15.32.39",
+      "score": 0.44222,
+      "is_anomaly": false,
+      "mean_rms": 0.081044,
+      "max_kurtosis": 4.2406
+    },
+    {
+      "index": 321,
+      "file_name": "2004.02.14.16.02.39",
+      "score": 0.44913,
+      "is_anomaly": false,
+      "mean_rms": 0.081737,
+      "max_kurtosis": 4.4256
+    },
+    {
+      "index": 324,
+      "file_name": "2004.02.14.16.32.39",
+      "score": 0.4207,
+      "is_anomaly": false,
+      "mean_rms": 0.081616,
+      "max_kurtosis": 4.2566
+    },
+    {
+      "index": 327,
+      "file_name": "2004.02.14.17.02.39",
+      "score": 0.44971,
+      "is_anomaly": false,
+      "mean_rms": 0.081408,
+      "max_kurtosis": 4.0374
+    },
+    {
+      "index": 330,
+      "file_name": "2004.02.14.17.32.39",
+      "score": 0.4028,
+      "is_anomaly": false,
+      "mean_rms": 0.081446,
+      "max_kurtosis": 4.3697
+    },
+    {
+      "index": 333,
+      "file_name": "2004.02.14.18.02.39",
+      "score": 0.47825,
+      "is_anomaly": false,
+      "mean_rms": 0.079988,
+      "max_kurtosis": 4.1021
+    },
+    {
+      "index": 336,
+      "file_name": "2004.02.14.18.32.39",
+      "score": 0.42104,
+      "is_anomaly": false,
+      "mean_rms": 0.08088,
+      "max_kurtosis": 4.6234
+    },
+    {
+      "index": 339,
+      "file_name": "2004.02.14.19.02.39",
+      "score": 0.39942,
+      "is_anomaly": false,
+      "mean_rms": 0.081704,
+      "max_kurtosis": 4.5066
+    },
+    {
+      "index": 342,
+      "file_name": "2004.02.14.19.32.39",
+      "score": 0.40426,
+      "is_anomaly": false,
+      "mean_rms": 0.08094,
+      "max_kurtosis": 4.0125
+    },
+    {
+      "index": 345,
+      "file_name": "2004.02.14.20.02.39",
+      "score": 0.42457,
+      "is_anomaly": false,
+      "mean_rms": 0.082246,
+      "max_kurtosis": 5.2658
+    },
+    {
+      "index": 348,
+      "file_name": "2004.02.14.20.32.39",
+      "score": 0.44335,
+      "is_anomaly": false,
+      "mean_rms": 0.080891,
+      "max_kurtosis": 5.1118
+    },
+    {
+      "index": 351,
+      "file_name": "2004.02.14.21.02.39",
+      "score": 0.41343,
+      "is_anomaly": false,
+      "mean_rms": 0.081269,
+      "max_kurtosis": 5.1042
+    },
+    {
+      "index": 354,
+      "file_name": "2004.02.14.21.32.39",
+      "score": 0.44359,
+      "is_anomaly": false,
+      "mean_rms": 0.081497,
+      "max_kurtosis": 4.9573
+    },
+    {
+      "index": 357,
+      "file_name": "2004.02.14.22.02.39",
+      "score": 0.41708,
+      "is_anomaly": false,
+      "mean_rms": 0.0819,
+      "max_kurtosis": 4.5093
+    },
+    {
+      "index": 360,
+      "file_name": "2004.02.14.22.32.39",
+      "score": 0.422,
+      "is_anomaly": false,
+      "mean_rms": 0.081169,
+      "max_kurtosis": 5.0616
+    },
+    {
+      "index": 363,
+      "file_name": "2004.02.14.23.02.39",
+      "score": 0.4049,
+      "is_anomaly": false,
+      "mean_rms": 0.081885,
+      "max_kurtosis": 4.7676
+    },
+    {
+      "index": 366,
+      "file_name": "2004.02.14.23.32.39",
+      "score": 0.45118,
+      "is_anomaly": false,
+      "mean_rms": 0.081204,
+      "max_kurtosis": 3.952
+    },
+    {
+      "index": 369,
+      "file_name": "2004.02.15.00.02.39",
+      "score": 0.39466,
+      "is_anomaly": false,
+      "mean_rms": 0.081517,
+      "max_kurtosis": 4.5415
+    },
+    {
+      "index": 372,
+      "file_name": "2004.02.15.00.32.39",
+      "score": 0.41818,
+      "is_anomaly": false,
+      "mean_rms": 0.0808,
+      "max_kurtosis": 4.8195
+    },
+    {
+      "index": 375,
+      "file_name": "2004.02.15.01.02.39",
+      "score": 0.43685,
+      "is_anomaly": false,
+      "mean_rms": 0.081814,
+      "max_kurtosis": 5.3411
+    },
+    {
+      "index": 378,
+      "file_name": "2004.02.15.01.32.39",
+      "score": 0.45226,
+      "is_anomaly": false,
+      "mean_rms": 0.08073,
+      "max_kurtosis": 5.388
+    },
+    {
+      "index": 381,
+      "file_name": "2004.02.15.02.02.39",
+      "score": 0.41908,
+      "is_anomaly": false,
+      "mean_rms": 0.082505,
+      "max_kurtosis": 4.2154
+    },
+    {
+      "index": 384,
+      "file_name": "2004.02.15.02.32.39",
+      "score": 0.4545,
+      "is_anomaly": false,
+      "mean_rms": 0.080575,
+      "max_kurtosis": 4.5347
+    },
+    {
+      "index": 387,
+      "file_name": "2004.02.15.03.02.39",
+      "score": 0.43054,
+      "is_anomaly": false,
+      "mean_rms": 0.080492,
+      "max_kurtosis": 4.3779
+    },
+    {
+      "index": 390,
+      "file_name": "2004.02.15.03.32.39",
+      "score": 0.4035,
+      "is_anomaly": false,
+      "mean_rms": 0.081408,
+      "max_kurtosis": 4.3553
+    },
+    {
+      "index": 393,
+      "file_name": "2004.02.15.04.02.39",
+      "score": 0.42075,
+      "is_anomaly": false,
+      "mean_rms": 0.081866,
+      "max_kurtosis": 4.2926
+    },
+    {
+      "index": 396,
+      "file_name": "2004.02.15.04.32.39",
+      "score": 0.39435,
+      "is_anomaly": false,
+      "mean_rms": 0.081609,
+      "max_kurtosis": 4.3321
+    },
+    {
+      "index": 399,
+      "file_name": "2004.02.15.05.02.39",
+      "score": 0.44839,
+      "is_anomaly": false,
+      "mean_rms": 0.081878,
+      "max_kurtosis": 5.1379
+    },
+    {
+      "index": 402,
+      "file_name": "2004.02.15.05.32.39",
+      "score": 0.40112,
+      "is_anomaly": false,
+      "mean_rms": 0.081332,
+      "max_kurtosis": 4.7458
+    },
+    {
+      "index": 405,
+      "file_name": "2004.02.15.06.02.39",
+      "score": 0.41846,
+      "is_anomaly": false,
+      "mean_rms": 0.081301,
+      "max_kurtosis": 4.8492
+    },
+    {
+      "index": 408,
+      "file_name": "2004.02.15.06.32.39",
+      "score": 0.4361,
+      "is_anomaly": false,
+      "mean_rms": 0.081076,
+      "max_kurtosis": 4.5479
+    },
+    {
+      "index": 411,
+      "file_name": "2004.02.15.07.02.39",
+      "score": 0.44954,
+      "is_anomaly": false,
+      "mean_rms": 0.081922,
+      "max_kurtosis": 4.7775
+    },
+    {
+      "index": 414,
+      "file_name": "2004.02.15.07.32.39",
+      "score": 0.43752,
+      "is_anomaly": false,
+      "mean_rms": 0.081234,
+      "max_kurtosis": 4.1916
+    },
+    {
+      "index": 417,
+      "file_name": "2004.02.15.08.02.39",
+      "score": 0.43993,
+      "is_anomaly": false,
+      "mean_rms": 0.081222,
+      "max_kurtosis": 4.8781
+    },
+    {
+      "index": 420,
+      "file_name": "2004.02.15.08.32.39",
+      "score": 0.44139,
+      "is_anomaly": false,
+      "mean_rms": 0.081671,
+      "max_kurtosis": 5.1708
+    },
+    {
+      "index": 423,
+      "file_name": "2004.02.15.09.02.39",
+      "score": 0.42376,
+      "is_anomaly": false,
+      "mean_rms": 0.081512,
+      "max_kurtosis": 4.2898
+    },
+    {
+      "index": 426,
+      "file_name": "2004.02.15.09.32.39",
+      "score": 0.42855,
+      "is_anomaly": false,
+      "mean_rms": 0.081138,
+      "max_kurtosis": 4.5516
+    },
+    {
+      "index": 429,
+      "file_name": "2004.02.15.10.02.39",
+      "score": 0.45401,
+      "is_anomaly": false,
+      "mean_rms": 0.081309,
+      "max_kurtosis": 3.9573
+    },
+    {
+      "index": 432,
+      "file_name": "2004.02.15.10.32.39",
+      "score": 0.43188,
+      "is_anomaly": false,
+      "mean_rms": 0.08122,
+      "max_kurtosis": 5.007
+    },
+    {
+      "index": 435,
+      "file_name": "2004.02.15.11.02.39",
+      "score": 0.40619,
+      "is_anomaly": false,
+      "mean_rms": 0.081207,
+      "max_kurtosis": 4.1563
+    },
+    {
+      "index": 438,
+      "file_name": "2004.02.15.11.32.39",
+      "score": 0.42311,
+      "is_anomaly": false,
+      "mean_rms": 0.081507,
+      "max_kurtosis": 4.3498
+    },
+    {
+      "index": 441,
+      "file_name": "2004.02.15.12.02.39",
+      "score": 0.4114,
+      "is_anomaly": false,
+      "mean_rms": 0.080936,
+      "max_kurtosis": 4.9472
+    },
+    {
+      "index": 444,
+      "file_name": "2004.02.15.12.32.39",
+      "score": 0.4197,
+      "is_anomaly": false,
+      "mean_rms": 0.081272,
+      "max_kurtosis": 5.3429
+    },
+    {
+      "index": 447,
+      "file_name": "2004.02.15.13.02.39",
+      "score": 0.50531,
+      "is_anomaly": true,
+      "mean_rms": 0.081756,
+      "max_kurtosis": 5.1443
+    },
+    {
+      "index": 450,
+      "file_name": "2004.02.15.13.32.39",
+      "score": 0.39479,
+      "is_anomaly": false,
+      "mean_rms": 0.081388,
+      "max_kurtosis": 4.3422
+    },
+    {
+      "index": 453,
+      "file_name": "2004.02.15.14.02.39",
+      "score": 0.4056,
+      "is_anomaly": false,
+      "mean_rms": 0.081964,
+      "max_kurtosis": 4.3216
+    },
+    {
+      "index": 456,
+      "file_name": "2004.02.15.14.32.39",
+      "score": 0.42494,
+      "is_anomaly": false,
+      "mean_rms": 0.080582,
+      "max_kurtosis": 3.9335
+    },
+    {
+      "index": 459,
+      "file_name": "2004.02.15.15.02.39",
+      "score": 0.44839,
+      "is_anomaly": false,
+      "mean_rms": 0.082158,
+      "max_kurtosis": 4.4947
+    },
+    {
+      "index": 462,
+      "file_name": "2004.02.15.15.32.39",
+      "score": 0.42293,
+      "is_anomaly": false,
+      "mean_rms": 0.082279,
+      "max_kurtosis": 4.215
+    },
+    {
+      "index": 465,
+      "file_name": "2004.02.15.16.02.39",
+      "score": 0.44321,
+      "is_anomaly": false,
+      "mean_rms": 0.080007,
+      "max_kurtosis": 4.2311
+    },
+    {
+      "index": 468,
+      "file_name": "2004.02.15.16.32.39",
+      "score": 0.42301,
+      "is_anomaly": false,
+      "mean_rms": 0.082115,
+      "max_kurtosis": 4.3722
+    },
+    {
+      "index": 471,
+      "file_name": "2004.02.15.17.02.39",
+      "score": 0.40986,
+      "is_anomaly": false,
+      "mean_rms": 0.081177,
+      "max_kurtosis": 3.9555
+    },
+    {
+      "index": 474,
+      "file_name": "2004.02.15.17.32.39",
+      "score": 0.43689,
+      "is_anomaly": false,
+      "mean_rms": 0.081382,
+      "max_kurtosis": 4.4957
+    },
+    {
+      "index": 477,
+      "file_name": "2004.02.15.18.02.39",
+      "score": 0.48851,
+      "is_anomaly": false,
+      "mean_rms": 0.080793,
+      "max_kurtosis": 4.0412
+    },
+    {
+      "index": 480,
+      "file_name": "2004.02.15.18.32.39",
+      "score": 0.47299,
+      "is_anomaly": false,
+      "mean_rms": 0.080278,
+      "max_kurtosis": 4.9044
+    },
+    {
+      "index": 483,
+      "file_name": "2004.02.15.19.02.39",
+      "score": 0.46678,
+      "is_anomaly": false,
+      "mean_rms": 0.080704,
+      "max_kurtosis": 4.6636
+    },
+    {
+      "index": 486,
+      "file_name": "2004.02.15.19.32.39",
+      "score": 0.44682,
+      "is_anomaly": false,
+      "mean_rms": 0.080425,
+      "max_kurtosis": 4.8004
+    },
+    {
+      "index": 489,
+      "file_name": "2004.02.15.20.02.39",
+      "score": 0.47582,
+      "is_anomaly": false,
+      "mean_rms": 0.079848,
+      "max_kurtosis": 4.7085
+    },
+    {
+      "index": 492,
+      "file_name": "2004.02.15.20.32.39",
+      "score": 0.43333,
+      "is_anomaly": false,
+      "mean_rms": 0.081126,
+      "max_kurtosis": 4.9564
+    },
+    {
+      "index": 495,
+      "file_name": "2004.02.15.21.02.39",
+      "score": 0.46268,
+      "is_anomaly": false,
+      "mean_rms": 0.08038,
+      "max_kurtosis": 5.3803
+    },
+    {
+      "index": 498,
+      "file_name": "2004.02.15.21.32.39",
+      "score": 0.44134,
+      "is_anomaly": false,
+      "mean_rms": 0.080931,
+      "max_kurtosis": 3.9472
+    },
+    {
+      "index": 501,
+      "file_name": "2004.02.15.22.02.39",
+      "score": 0.44314,
+      "is_anomaly": false,
+      "mean_rms": 0.080649,
+      "max_kurtosis": 4.6722
+    },
+    {
+      "index": 504,
+      "file_name": "2004.02.15.22.32.39",
+      "score": 0.4216,
+      "is_anomaly": false,
+      "mean_rms": 0.082383,
+      "max_kurtosis": 4.8708
+    },
+    {
+      "index": 507,
+      "file_name": "2004.02.15.23.02.39",
+      "score": 0.41722,
+      "is_anomaly": false,
+      "mean_rms": 0.082194,
+      "max_kurtosis": 4.6492
+    },
+    {
+      "index": 510,
+      "file_name": "2004.02.15.23.32.39",
+      "score": 0.3922,
+      "is_anomaly": false,
+      "mean_rms": 0.081076,
+      "max_kurtosis": 4.3241
+    },
+    {
+      "index": 513,
+      "file_name": "2004.02.16.00.02.39",
+      "score": 0.42033,
+      "is_anomaly": false,
+      "mean_rms": 0.081131,
+      "max_kurtosis": 4.0802
+    },
+    {
+      "index": 516,
+      "file_name": "2004.02.16.00.32.39",
+      "score": 0.4521,
+      "is_anomaly": false,
+      "mean_rms": 0.080997,
+      "max_kurtosis": 4.0411
+    },
+    {
+      "index": 519,
+      "file_name": "2004.02.16.01.02.39",
+      "score": 0.41387,
+      "is_anomaly": false,
+      "mean_rms": 0.081111,
+      "max_kurtosis": 4.7789
+    },
+    {
+      "index": 522,
+      "file_name": "2004.02.16.01.32.39",
+      "score": 0.4177,
+      "is_anomaly": false,
+      "mean_rms": 0.081483,
+      "max_kurtosis": 4.8919
+    },
+    {
+      "index": 525,
+      "file_name": "2004.02.16.02.02.39",
+      "score": 0.48023,
+      "is_anomaly": false,
+      "mean_rms": 0.082681,
+      "max_kurtosis": 4.8751
+    },
+    {
+      "index": 528,
+      "file_name": "2004.02.16.02.32.39",
+      "score": 0.4039,
+      "is_anomaly": false,
+      "mean_rms": 0.081546,
+      "max_kurtosis": 4.4549
+    },
+    {
+      "index": 531,
+      "file_name": "2004.02.16.03.02.39",
+      "score": 0.43151,
+      "is_anomaly": false,
+      "mean_rms": 0.080946,
+      "max_kurtosis": 4.8171
+    },
+    {
+      "index": 534,
+      "file_name": "2004.02.16.03.32.39",
+      "score": 0.43913,
+      "is_anomaly": false,
+      "mean_rms": 0.082834,
+      "max_kurtosis": 5.2638
+    },
+    {
+      "index": 537,
+      "file_name": "2004.02.16.04.02.39",
+      "score": 0.50709,
+      "is_anomaly": true,
+      "mean_rms": 0.083154,
+      "max_kurtosis": 6.3002
+    },
+    {
+      "index": 540,
+      "file_name": "2004.02.16.04.32.39",
+      "score": 0.4392,
+      "is_anomaly": false,
+      "mean_rms": 0.083279,
+      "max_kurtosis": 4.7408
+    },
+    {
+      "index": 543,
+      "file_name": "2004.02.16.05.02.39",
+      "score": 0.45716,
+      "is_anomaly": false,
+      "mean_rms": 0.083489,
+      "max_kurtosis": 4.3931
+    },
+    {
+      "index": 546,
+      "file_name": "2004.02.16.05.32.39",
+      "score": 0.47292,
+      "is_anomaly": false,
+      "mean_rms": 0.082944,
+      "max_kurtosis": 4.3496
+    },
+    {
+      "index": 549,
+      "file_name": "2004.02.16.06.02.39",
+      "score": 0.42664,
+      "is_anomaly": false,
+      "mean_rms": 0.084194,
+      "max_kurtosis": 4.4177
+    },
+    {
+      "index": 552,
+      "file_name": "2004.02.16.06.32.39",
+      "score": 0.53323,
+      "is_anomaly": true,
+      "mean_rms": 0.083383,
+      "max_kurtosis": 4.1721
+    },
+    {
+      "index": 555,
+      "file_name": "2004.02.16.07.02.39",
+      "score": 0.45423,
+      "is_anomaly": false,
+      "mean_rms": 0.083872,
+      "max_kurtosis": 4.4859
+    },
+    {
+      "index": 558,
+      "file_name": "2004.02.16.07.32.39",
+      "score": 0.45144,
+      "is_anomaly": false,
+      "mean_rms": 0.082483,
+      "max_kurtosis": 4.4482
+    },
+    {
+      "index": 561,
+      "file_name": "2004.02.16.08.02.39",
+      "score": 0.44194,
+      "is_anomaly": false,
+      "mean_rms": 0.083911,
+      "max_kurtosis": 4.8246
+    },
+    {
+      "index": 564,
+      "file_name": "2004.02.16.08.32.39",
+      "score": 0.45631,
+      "is_anomaly": false,
+      "mean_rms": 0.083463,
+      "max_kurtosis": 4.3681
+    },
+    {
+      "index": 567,
+      "file_name": "2004.02.16.09.02.39",
+      "score": 0.46117,
+      "is_anomaly": false,
+      "mean_rms": 0.083233,
+      "max_kurtosis": 4.3055
+    },
+    {
+      "index": 570,
+      "file_name": "2004.02.16.09.32.39",
+      "score": 0.44143,
+      "is_anomaly": false,
+      "mean_rms": 0.084425,
+      "max_kurtosis": 4.5045
+    },
+    {
+      "index": 573,
+      "file_name": "2004.02.16.10.02.39",
+      "score": 0.46554,
+      "is_anomaly": false,
+      "mean_rms": 0.084608,
+      "max_kurtosis": 4.859
+    },
+    {
+      "index": 576,
+      "file_name": "2004.02.16.10.32.39",
+      "score": 0.49524,
+      "is_anomaly": true,
+      "mean_rms": 0.083999,
+      "max_kurtosis": 4.4665
+    },
+    {
+      "index": 579,
+      "file_name": "2004.02.16.11.02.39",
+      "score": 0.53892,
+      "is_anomaly": true,
+      "mean_rms": 0.0853,
+      "max_kurtosis": 4.1704
+    },
+    {
+      "index": 582,
+      "file_name": "2004.02.16.11.32.39",
+      "score": 0.44325,
+      "is_anomaly": false,
+      "mean_rms": 0.084092,
+      "max_kurtosis": 4.4339
+    },
+    {
+      "index": 585,
+      "file_name": "2004.02.16.12.02.39",
+      "score": 0.45157,
+      "is_anomaly": false,
+      "mean_rms": 0.083862,
+      "max_kurtosis": 4.3548
+    },
+    {
+      "index": 588,
+      "file_name": "2004.02.16.12.32.39",
+      "score": 0.49743,
+      "is_anomaly": true,
+      "mean_rms": 0.084279,
+      "max_kurtosis": 4.6506
+    },
+    {
+      "index": 591,
+      "file_name": "2004.02.16.13.02.39",
+      "score": 0.49195,
+      "is_anomaly": false,
+      "mean_rms": 0.083664,
+      "max_kurtosis": 3.9664
+    },
+    {
+      "index": 594,
+      "file_name": "2004.02.16.13.32.39",
+      "score": 0.45682,
+      "is_anomaly": false,
+      "mean_rms": 0.085585,
+      "max_kurtosis": 4.3767
+    },
+    {
+      "index": 597,
+      "file_name": "2004.02.16.14.02.39",
+      "score": 0.43487,
+      "is_anomaly": false,
+      "mean_rms": 0.085836,
+      "max_kurtosis": 4.3359
+    },
+    {
+      "index": 600,
+      "file_name": "2004.02.16.14.32.39",
+      "score": 0.47216,
+      "is_anomaly": false,
+      "mean_rms": 0.085412,
+      "max_kurtosis": 4.1487
+    },
+    {
+      "index": 603,
+      "file_name": "2004.02.16.15.02.39",
+      "score": 0.52067,
+      "is_anomaly": true,
+      "mean_rms": 0.085245,
+      "max_kurtosis": 4.1542
+    },
+    {
+      "index": 606,
+      "file_name": "2004.02.16.15.32.39",
+      "score": 0.47762,
+      "is_anomaly": false,
+      "mean_rms": 0.084853,
+      "max_kurtosis": 5.1309
+    },
+    {
+      "index": 609,
+      "file_name": "2004.02.16.16.02.39",
+      "score": 0.45031,
+      "is_anomaly": false,
+      "mean_rms": 0.086064,
+      "max_kurtosis": 4.9462
+    },
+    {
+      "index": 612,
+      "file_name": "2004.02.16.16.32.39",
+      "score": 0.47021,
+      "is_anomaly": false,
+      "mean_rms": 0.086075,
+      "max_kurtosis": 4.4563
+    },
+    {
+      "index": 615,
+      "file_name": "2004.02.16.17.02.39",
+      "score": 0.46137,
+      "is_anomaly": false,
+      "mean_rms": 0.086296,
+      "max_kurtosis": 4.3975
+    },
+    {
+      "index": 618,
+      "file_name": "2004.02.16.17.32.39",
+      "score": 0.50687,
+      "is_anomaly": true,
+      "mean_rms": 0.087042,
+      "max_kurtosis": 4.3641
+    },
+    {
+      "index": 621,
+      "file_name": "2004.02.16.18.02.39",
+      "score": 0.55738,
+      "is_anomaly": true,
+      "mean_rms": 0.087608,
+      "max_kurtosis": 4.272
+    },
+    {
+      "index": 624,
+      "file_name": "2004.02.16.18.32.39",
+      "score": 0.51623,
+      "is_anomaly": true,
+      "mean_rms": 0.087058,
+      "max_kurtosis": 4.2135
+    },
+    {
+      "index": 627,
+      "file_name": "2004.02.16.19.02.39",
+      "score": 0.48441,
+      "is_anomaly": false,
+      "mean_rms": 0.085945,
+      "max_kurtosis": 4.4442
+    },
+    {
+      "index": 630,
+      "file_name": "2004.02.16.19.32.39",
+      "score": 0.46408,
+      "is_anomaly": false,
+      "mean_rms": 0.085771,
+      "max_kurtosis": 4.7665
+    },
+    {
+      "index": 633,
+      "file_name": "2004.02.16.20.02.39",
+      "score": 0.48429,
+      "is_anomaly": false,
+      "mean_rms": 0.085433,
+      "max_kurtosis": 4.6305
+    },
+    {
+      "index": 636,
+      "file_name": "2004.02.16.20.32.39",
+      "score": 0.50062,
+      "is_anomaly": true,
+      "mean_rms": 0.086072,
+      "max_kurtosis": 4.8206
+    },
+    {
+      "index": 639,
+      "file_name": "2004.02.16.21.02.39",
+      "score": 0.49223,
+      "is_anomaly": false,
+      "mean_rms": 0.086908,
+      "max_kurtosis": 4.0215
+    },
+    {
+      "index": 642,
+      "file_name": "2004.02.16.21.32.39",
+      "score": 0.52543,
+      "is_anomaly": true,
+      "mean_rms": 0.086888,
+      "max_kurtosis": 5.0025
+    },
+    {
+      "index": 645,
+      "file_name": "2004.02.16.22.02.39",
+      "score": 0.51071,
+      "is_anomaly": true,
+      "mean_rms": 0.086522,
+      "max_kurtosis": 4.146
+    },
+    {
+      "index": 648,
+      "file_name": "2004.02.16.22.32.39",
+      "score": 0.57528,
+      "is_anomaly": true,
+      "mean_rms": 0.088825,
+      "max_kurtosis": 4.5137
+    },
+    {
+      "index": 651,
+      "file_name": "2004.02.16.23.02.39",
+      "score": 0.55741,
+      "is_anomaly": true,
+      "mean_rms": 0.088632,
+      "max_kurtosis": 4.0983
+    },
+    {
+      "index": 654,
+      "file_name": "2004.02.16.23.32.39",
+      "score": 0.50488,
+      "is_anomaly": true,
+      "mean_rms": 0.088648,
+      "max_kurtosis": 4.3815
+    },
+    {
+      "index": 657,
+      "file_name": "2004.02.17.00.02.39",
+      "score": 0.56689,
+      "is_anomaly": true,
+      "mean_rms": 0.089335,
+      "max_kurtosis": 4.3671
+    },
+    {
+      "index": 660,
+      "file_name": "2004.02.17.00.32.39",
+      "score": 0.53891,
+      "is_anomaly": true,
+      "mean_rms": 0.089026,
+      "max_kurtosis": 4.534
+    },
+    {
+      "index": 663,
+      "file_name": "2004.02.17.01.02.39",
+      "score": 0.56824,
+      "is_anomaly": true,
+      "mean_rms": 0.087875,
+      "max_kurtosis": 4.2881
+    },
+    {
+      "index": 666,
+      "file_name": "2004.02.17.01.32.39",
+      "score": 0.54725,
+      "is_anomaly": true,
+      "mean_rms": 0.089801,
+      "max_kurtosis": 4.1583
+    },
+    {
+      "index": 669,
+      "file_name": "2004.02.17.02.02.39",
+      "score": 0.54655,
+      "is_anomaly": true,
+      "mean_rms": 0.088963,
+      "max_kurtosis": 4.729
+    },
+    {
+      "index": 672,
+      "file_name": "2004.02.17.02.32.39",
+      "score": 0.53564,
+      "is_anomaly": true,
+      "mean_rms": 0.088989,
+      "max_kurtosis": 4.5577
+    },
+    {
+      "index": 675,
+      "file_name": "2004.02.17.03.02.39",
+      "score": 0.53371,
+      "is_anomaly": true,
+      "mean_rms": 0.088013,
+      "max_kurtosis": 4.2572
+    },
+    {
+      "index": 678,
+      "file_name": "2004.02.17.03.32.39",
+      "score": 0.51561,
+      "is_anomaly": true,
+      "mean_rms": 0.089153,
+      "max_kurtosis": 4.3098
+    },
+    {
+      "index": 681,
+      "file_name": "2004.02.17.04.02.39",
+      "score": 0.5444,
+      "is_anomaly": true,
+      "mean_rms": 0.087882,
+      "max_kurtosis": 4.5143
+    },
+    {
+      "index": 684,
+      "file_name": "2004.02.17.04.32.39",
+      "score": 0.54009,
+      "is_anomaly": true,
+      "mean_rms": 0.088996,
+      "max_kurtosis": 4.6691
+    },
+    {
+      "index": 687,
+      "file_name": "2004.02.17.05.02.39",
+      "score": 0.57614,
+      "is_anomaly": true,
+      "mean_rms": 0.08816,
+      "max_kurtosis": 4.0878
+    },
+    {
+      "index": 690,
+      "file_name": "2004.02.17.05.32.39",
+      "score": 0.57947,
+      "is_anomaly": true,
+      "mean_rms": 0.08932,
+      "max_kurtosis": 4.2099
+    },
+    {
+      "index": 693,
+      "file_name": "2004.02.17.06.02.39",
+      "score": 0.55658,
+      "is_anomaly": true,
+      "mean_rms": 0.090191,
+      "max_kurtosis": 4.0424
+    },
+    {
+      "index": 696,
+      "file_name": "2004.02.17.06.32.39",
+      "score": 0.588,
+      "is_anomaly": true,
+      "mean_rms": 0.090123,
+      "max_kurtosis": 4.1015
+    },
+    {
+      "index": 699,
+      "file_name": "2004.02.17.07.02.39",
+      "score": 0.56593,
+      "is_anomaly": true,
+      "mean_rms": 0.090801,
+      "max_kurtosis": 4.1474
+    },
+    {
+      "index": 702,
+      "file_name": "2004.02.17.07.32.39",
+      "score": 0.59274,
+      "is_anomaly": true,
+      "mean_rms": 0.108234,
+      "max_kurtosis": 5.3891
+    },
+    {
+      "index": 705,
+      "file_name": "2004.02.17.08.02.39",
+      "score": 0.59704,
+      "is_anomaly": true,
+      "mean_rms": 0.109323,
+      "max_kurtosis": 5.6189
+    },
+    {
+      "index": 708,
+      "file_name": "2004.02.17.08.32.39",
+      "score": 0.60347,
+      "is_anomaly": true,
+      "mean_rms": 0.108585,
+      "max_kurtosis": 5.4673
+    },
+    {
+      "index": 711,
+      "file_name": "2004.02.17.09.02.39",
+      "score": 0.59888,
+      "is_anomaly": true,
+      "mean_rms": 0.109834,
+      "max_kurtosis": 5.5476
+    },
+    {
+      "index": 714,
+      "file_name": "2004.02.17.09.32.39",
+      "score": 0.61758,
+      "is_anomaly": true,
+      "mean_rms": 0.108349,
+      "max_kurtosis": 5.2361
+    },
+    {
+      "index": 717,
+      "file_name": "2004.02.17.10.02.39",
+      "score": 0.61044,
+      "is_anomaly": true,
+      "mean_rms": 0.106878,
+      "max_kurtosis": 5.5099
+    },
+    {
+      "index": 720,
+      "file_name": "2004.02.17.10.32.39",
+      "score": 0.62771,
+      "is_anomaly": true,
+      "mean_rms": 0.106822,
+      "max_kurtosis": 5.5159
+    },
+    {
+      "index": 723,
+      "file_name": "2004.02.17.11.02.39",
+      "score": 0.63177,
+      "is_anomaly": true,
+      "mean_rms": 0.106694,
+      "max_kurtosis": 5.5319
+    },
+    {
+      "index": 726,
+      "file_name": "2004.02.17.11.32.39",
+      "score": 0.59104,
+      "is_anomaly": true,
+      "mean_rms": 0.107768,
+      "max_kurtosis": 5.3045
+    },
+    {
+      "index": 729,
+      "file_name": "2004.02.17.12.02.39",
+      "score": 0.61532,
+      "is_anomaly": true,
+      "mean_rms": 0.106591,
+      "max_kurtosis": 5.3487
+    },
+    {
+      "index": 732,
+      "file_name": "2004.02.17.12.32.39",
+      "score": 0.61469,
+      "is_anomaly": true,
+      "mean_rms": 0.106349,
+      "max_kurtosis": 5.5398
+    },
+    {
+      "index": 735,
+      "file_name": "2004.02.17.13.02.39",
+      "score": 0.61313,
+      "is_anomaly": true,
+      "mean_rms": 0.104135,
+      "max_kurtosis": 5.381
+    },
+    {
+      "index": 738,
+      "file_name": "2004.02.17.13.32.39",
+      "score": 0.59536,
+      "is_anomaly": true,
+      "mean_rms": 0.101604,
+      "max_kurtosis": 5.2604
+    },
+    {
+      "index": 741,
+      "file_name": "2004.02.17.14.02.39",
+      "score": 0.61046,
+      "is_anomaly": true,
+      "mean_rms": 0.101564,
+      "max_kurtosis": 5.2045
+    },
+    {
+      "index": 744,
+      "file_name": "2004.02.17.14.32.39",
+      "score": 0.62509,
+      "is_anomaly": true,
+      "mean_rms": 0.100183,
+      "max_kurtosis": 4.9866
+    },
+    {
+      "index": 747,
+      "file_name": "2004.02.17.15.02.39",
+      "score": 0.59657,
+      "is_anomaly": true,
+      "mean_rms": 0.100774,
+      "max_kurtosis": 5.2252
+    },
+    {
+      "index": 750,
+      "file_name": "2004.02.17.15.32.39",
+      "score": 0.5968,
+      "is_anomaly": true,
+      "mean_rms": 0.10062,
+      "max_kurtosis": 5.0294
+    },
+    {
+      "index": 753,
+      "file_name": "2004.02.17.16.02.39",
+      "score": 0.62157,
+      "is_anomaly": true,
+      "mean_rms": 0.098922,
+      "max_kurtosis": 5.1121
+    },
+    {
+      "index": 756,
+      "file_name": "2004.02.17.16.32.39",
+      "score": 0.56358,
+      "is_anomaly": true,
+      "mean_rms": 0.096922,
+      "max_kurtosis": 4.9455
+    },
+    {
+      "index": 759,
+      "file_name": "2004.02.17.17.02.39",
+      "score": 0.66001,
+      "is_anomaly": true,
+      "mean_rms": 0.097003,
+      "max_kurtosis": 5.0802
+    },
+    {
+      "index": 762,
+      "file_name": "2004.02.17.17.32.39",
+      "score": 0.60566,
+      "is_anomaly": true,
+      "mean_rms": 0.095749,
+      "max_kurtosis": 4.4948
+    },
+    {
+      "index": 765,
+      "file_name": "2004.02.17.18.02.39",
+      "score": 0.59616,
+      "is_anomaly": true,
+      "mean_rms": 0.092127,
+      "max_kurtosis": 4.5523
+    },
+    {
+      "index": 768,
+      "file_name": "2004.02.17.18.32.39",
+      "score": 0.58886,
+      "is_anomaly": true,
+      "mean_rms": 0.093309,
+      "max_kurtosis": 4.6093
+    },
+    {
+      "index": 771,
+      "file_name": "2004.02.17.19.02.39",
+      "score": 0.57873,
+      "is_anomaly": true,
+      "mean_rms": 0.091935,
+      "max_kurtosis": 4.5061
+    },
+    {
+      "index": 774,
+      "file_name": "2004.02.17.19.32.39",
+      "score": 0.59165,
+      "is_anomaly": true,
+      "mean_rms": 0.091041,
+      "max_kurtosis": 4.1529
+    },
+    {
+      "index": 777,
+      "file_name": "2004.02.17.20.02.39",
+      "score": 0.58151,
+      "is_anomaly": true,
+      "mean_rms": 0.092558,
+      "max_kurtosis": 4.2177
+    },
+    {
+      "index": 780,
+      "file_name": "2004.02.17.20.32.39",
+      "score": 0.57704,
+      "is_anomaly": true,
+      "mean_rms": 0.090727,
+      "max_kurtosis": 3.9384
+    },
+    {
+      "index": 783,
+      "file_name": "2004.02.17.21.02.39",
+      "score": 0.62318,
+      "is_anomaly": true,
+      "mean_rms": 0.090457,
+      "max_kurtosis": 4.4501
+    },
+    {
+      "index": 786,
+      "file_name": "2004.02.17.21.32.39",
+      "score": 0.57266,
+      "is_anomaly": true,
+      "mean_rms": 0.091027,
+      "max_kurtosis": 3.9734
+    },
+    {
+      "index": 789,
+      "file_name": "2004.02.17.22.02.39",
+      "score": 0.53642,
+      "is_anomaly": true,
+      "mean_rms": 0.089963,
+      "max_kurtosis": 4.2203
+    },
+    {
+      "index": 792,
+      "file_name": "2004.02.17.22.32.39",
+      "score": 0.59548,
+      "is_anomaly": true,
+      "mean_rms": 0.09013,
+      "max_kurtosis": 4.2113
+    },
+    {
+      "index": 795,
+      "file_name": "2004.02.17.23.02.39",
+      "score": 0.58439,
+      "is_anomaly": true,
+      "mean_rms": 0.091663,
+      "max_kurtosis": 4.0804
+    },
+    {
+      "index": 798,
+      "file_name": "2004.02.17.23.32.39",
+      "score": 0.5714,
+      "is_anomaly": true,
+      "mean_rms": 0.089912,
+      "max_kurtosis": 4.071
+    },
+    {
+      "index": 801,
+      "file_name": "2004.02.18.00.02.39",
+      "score": 0.55201,
+      "is_anomaly": true,
+      "mean_rms": 0.091863,
+      "max_kurtosis": 4.3833
+    },
+    {
+      "index": 804,
+      "file_name": "2004.02.18.00.32.39",
+      "score": 0.56961,
+      "is_anomaly": true,
+      "mean_rms": 0.0923,
+      "max_kurtosis": 4.0072
+    },
+    {
+      "index": 807,
+      "file_name": "2004.02.18.01.02.39",
+      "score": 0.54856,
+      "is_anomaly": true,
+      "mean_rms": 0.092879,
+      "max_kurtosis": 4.1882
+    },
+    {
+      "index": 810,
+      "file_name": "2004.02.18.01.32.39",
+      "score": 0.55586,
+      "is_anomaly": true,
+      "mean_rms": 0.091791,
+      "max_kurtosis": 4.676
+    },
+    {
+      "index": 813,
+      "file_name": "2004.02.18.02.02.39",
+      "score": 0.583,
+      "is_anomaly": true,
+      "mean_rms": 0.091659,
+      "max_kurtosis": 4.7623
+    },
+    {
+      "index": 816,
+      "file_name": "2004.02.18.02.32.39",
+      "score": 0.559,
+      "is_anomaly": true,
+      "mean_rms": 0.093015,
+      "max_kurtosis": 4.2775
+    },
+    {
+      "index": 819,
+      "file_name": "2004.02.18.03.02.39",
+      "score": 0.56423,
+      "is_anomaly": true,
+      "mean_rms": 0.093478,
+      "max_kurtosis": 4.4701
+    },
+    {
+      "index": 822,
+      "file_name": "2004.02.18.03.32.39",
+      "score": 0.6075,
+      "is_anomaly": true,
+      "mean_rms": 0.094031,
+      "max_kurtosis": 3.9866
+    },
+    {
+      "index": 825,
+      "file_name": "2004.02.18.04.02.39",
+      "score": 0.58193,
+      "is_anomaly": true,
+      "mean_rms": 0.100715,
+      "max_kurtosis": 4.5254
+    },
+    {
+      "index": 828,
+      "file_name": "2004.02.18.04.32.39",
+      "score": 0.59015,
+      "is_anomaly": true,
+      "mean_rms": 0.102574,
+      "max_kurtosis": 4.3526
+    },
+    {
+      "index": 831,
+      "file_name": "2004.02.18.05.02.39",
+      "score": 0.6304,
+      "is_anomaly": true,
+      "mean_rms": 0.103523,
+      "max_kurtosis": 4.6213
+    },
+    {
+      "index": 834,
+      "file_name": "2004.02.18.05.32.39",
+      "score": 0.61135,
+      "is_anomaly": true,
+      "mean_rms": 0.104813,
+      "max_kurtosis": 4.8113
+    },
+    {
+      "index": 837,
+      "file_name": "2004.02.18.06.02.39",
+      "score": 0.62016,
+      "is_anomaly": true,
+      "mean_rms": 0.107187,
+      "max_kurtosis": 4.7222
+    },
+    {
+      "index": 840,
+      "file_name": "2004.02.18.06.32.39",
+      "score": 0.63524,
+      "is_anomaly": true,
+      "mean_rms": 0.108723,
+      "max_kurtosis": 4.7976
+    },
+    {
+      "index": 843,
+      "file_name": "2004.02.18.07.02.39",
+      "score": 0.61279,
+      "is_anomaly": true,
+      "mean_rms": 0.109289,
+      "max_kurtosis": 4.9828
+    },
+    {
+      "index": 846,
+      "file_name": "2004.02.18.07.32.39",
+      "score": 0.5937,
+      "is_anomaly": true,
+      "mean_rms": 0.109308,
+      "max_kurtosis": 5.2467
+    },
+    {
+      "index": 849,
+      "file_name": "2004.02.18.08.02.39",
+      "score": 0.59804,
+      "is_anomaly": true,
+      "mean_rms": 0.111767,
+      "max_kurtosis": 4.9487
+    },
+    {
+      "index": 852,
+      "file_name": "2004.02.18.08.32.39",
+      "score": 0.62659,
+      "is_anomaly": true,
+      "mean_rms": 0.110848,
+      "max_kurtosis": 4.9234
+    },
+    {
+      "index": 855,
+      "file_name": "2004.02.18.09.02.39",
+      "score": 0.61858,
+      "is_anomaly": true,
+      "mean_rms": 0.108827,
+      "max_kurtosis": 4.8856
+    },
+    {
+      "index": 858,
+      "file_name": "2004.02.18.09.32.39",
+      "score": 0.63443,
+      "is_anomaly": true,
+      "mean_rms": 0.108405,
+      "max_kurtosis": 4.6569
+    },
+    {
+      "index": 861,
+      "file_name": "2004.02.18.10.02.39",
+      "score": 0.64211,
+      "is_anomaly": true,
+      "mean_rms": 0.108108,
+      "max_kurtosis": 4.93
+    },
+    {
+      "index": 864,
+      "file_name": "2004.02.18.10.32.39",
+      "score": 0.63574,
+      "is_anomaly": true,
+      "mean_rms": 0.10872,
+      "max_kurtosis": 4.8623
+    },
+    {
+      "index": 867,
+      "file_name": "2004.02.18.11.02.39",
+      "score": 0.62987,
+      "is_anomaly": true,
+      "mean_rms": 0.105737,
+      "max_kurtosis": 4.9097
+    },
+    {
+      "index": 870,
+      "file_name": "2004.02.18.11.32.39",
+      "score": 0.62666,
+      "is_anomaly": true,
+      "mean_rms": 0.105777,
+      "max_kurtosis": 4.8247
+    },
+    {
+      "index": 873,
+      "file_name": "2004.02.18.12.02.39",
+      "score": 0.62146,
+      "is_anomaly": true,
+      "mean_rms": 0.111756,
+      "max_kurtosis": 5.2079
+    },
+    {
+      "index": 876,
+      "file_name": "2004.02.18.12.32.39",
+      "score": 0.64232,
+      "is_anomaly": true,
+      "mean_rms": 0.109754,
+      "max_kurtosis": 4.9357
+    },
+    {
+      "index": 879,
+      "file_name": "2004.02.18.13.02.39",
+      "score": 0.62919,
+      "is_anomaly": true,
+      "mean_rms": 0.108959,
+      "max_kurtosis": 5.3247
+    },
+    {
+      "index": 882,
+      "file_name": "2004.02.18.13.32.39",
+      "score": 0.63759,
+      "is_anomaly": true,
+      "mean_rms": 0.108573,
+      "max_kurtosis": 5.7027
+    },
+    {
+      "index": 885,
+      "file_name": "2004.02.18.14.02.39",
+      "score": 0.67396,
+      "is_anomaly": true,
+      "mean_rms": 0.110855,
+      "max_kurtosis": 5.2416
+    },
+    {
+      "index": 888,
+      "file_name": "2004.02.18.14.32.39",
+      "score": 0.65028,
+      "is_anomaly": true,
+      "mean_rms": 0.110382,
+      "max_kurtosis": 5.6162
+    },
+    {
+      "index": 891,
+      "file_name": "2004.02.18.15.02.39",
+      "score": 0.64666,
+      "is_anomaly": true,
+      "mean_rms": 0.108024,
+      "max_kurtosis": 5.5008
+    },
+    {
+      "index": 894,
+      "file_name": "2004.02.18.15.32.39",
+      "score": 0.67867,
+      "is_anomaly": true,
+      "mean_rms": 0.103933,
+      "max_kurtosis": 4.17
+    },
+    {
+      "index": 897,
+      "file_name": "2004.02.18.16.02.39",
+      "score": 0.65062,
+      "is_anomaly": true,
+      "mean_rms": 0.102806,
+      "max_kurtosis": 3.7442
+    },
+    {
+      "index": 900,
+      "file_name": "2004.02.18.16.32.39",
+      "score": 0.64769,
+      "is_anomaly": true,
+      "mean_rms": 0.103759,
+      "max_kurtosis": 3.6547
+    },
+    {
+      "index": 903,
+      "file_name": "2004.02.18.17.02.39",
+      "score": 0.67154,
+      "is_anomaly": true,
+      "mean_rms": 0.112206,
+      "max_kurtosis": 3.8912
+    },
+    {
+      "index": 906,
+      "file_name": "2004.02.18.17.32.39",
+      "score": 0.66719,
+      "is_anomaly": true,
+      "mean_rms": 0.122005,
+      "max_kurtosis": 4.1833
+    },
+    {
+      "index": 909,
+      "file_name": "2004.02.18.18.02.39",
+      "score": 0.68675,
+      "is_anomaly": true,
+      "mean_rms": 0.123176,
+      "max_kurtosis": 4.3034
+    },
+    {
+      "index": 912,
+      "file_name": "2004.02.18.18.32.39",
+      "score": 0.65254,
+      "is_anomaly": true,
+      "mean_rms": 0.123025,
+      "max_kurtosis": 4.1462
+    },
+    {
+      "index": 915,
+      "file_name": "2004.02.18.19.02.39",
+      "score": 0.66323,
+      "is_anomaly": true,
+      "mean_rms": 0.128732,
+      "max_kurtosis": 4.8301
+    },
+    {
+      "index": 918,
+      "file_name": "2004.02.18.19.32.39",
+      "score": 0.68826,
+      "is_anomaly": true,
+      "mean_rms": 0.124658,
+      "max_kurtosis": 4.7448
+    },
+    {
+      "index": 921,
+      "file_name": "2004.02.18.20.02.39",
+      "score": 0.70146,
+      "is_anomaly": true,
+      "mean_rms": 0.127017,
+      "max_kurtosis": 5.1146
+    },
+    {
+      "index": 924,
+      "file_name": "2004.02.18.20.32.39",
+      "score": 0.70132,
+      "is_anomaly": true,
+      "mean_rms": 0.129266,
+      "max_kurtosis": 4.3135
+    },
+    {
+      "index": 927,
+      "file_name": "2004.02.18.21.02.39",
+      "score": 0.67189,
+      "is_anomaly": true,
+      "mean_rms": 0.124149,
+      "max_kurtosis": 3.8787
+    },
+    {
+      "index": 930,
+      "file_name": "2004.02.18.21.32.39",
+      "score": 0.63441,
+      "is_anomaly": true,
+      "mean_rms": 0.127275,
+      "max_kurtosis": 3.3978
+    },
+    {
+      "index": 933,
+      "file_name": "2004.02.18.22.02.39",
+      "score": 0.69062,
+      "is_anomaly": true,
+      "mean_rms": 0.138444,
+      "max_kurtosis": 3.8609
+    },
+    {
+      "index": 936,
+      "file_name": "2004.02.18.22.32.39",
+      "score": 0.70587,
+      "is_anomaly": true,
+      "mean_rms": 0.140619,
+      "max_kurtosis": 4.8162
+    },
+    {
+      "index": 939,
+      "file_name": "2004.02.18.23.02.39",
+      "score": 0.70773,
+      "is_anomaly": true,
+      "mean_rms": 0.131663,
+      "max_kurtosis": 3.7069
+    },
+    {
+      "index": 942,
+      "file_name": "2004.02.18.23.32.39",
+      "score": 0.69766,
+      "is_anomaly": true,
+      "mean_rms": 0.133074,
+      "max_kurtosis": 3.2386
+    },
+    {
+      "index": 945,
+      "file_name": "2004.02.19.00.02.39",
+      "score": 0.6907,
+      "is_anomaly": true,
+      "mean_rms": 0.147843,
+      "max_kurtosis": 4.4587
+    },
+    {
+      "index": 948,
+      "file_name": "2004.02.19.00.32.39",
+      "score": 0.67082,
+      "is_anomaly": true,
+      "mean_rms": 0.130597,
+      "max_kurtosis": 3.3269
+    },
+    {
+      "index": 951,
+      "file_name": "2004.02.19.01.02.39",
+      "score": 0.7089,
+      "is_anomaly": true,
+      "mean_rms": 0.152745,
+      "max_kurtosis": 4.374
+    },
+    {
+      "index": 954,
+      "file_name": "2004.02.19.01.32.39",
+      "score": 0.69299,
+      "is_anomaly": true,
+      "mean_rms": 0.153115,
+      "max_kurtosis": 3.6125
+    },
+    {
+      "index": 957,
+      "file_name": "2004.02.19.02.02.39",
+      "score": 0.67829,
+      "is_anomaly": true,
+      "mean_rms": 0.134689,
+      "max_kurtosis": 3.2673
+    },
+    {
+      "index": 960,
+      "file_name": "2004.02.19.02.32.39",
+      "score": 0.72721,
+      "is_anomaly": true,
+      "mean_rms": 0.157974,
+      "max_kurtosis": 3.5709
+    },
+    {
+      "index": 963,
+      "file_name": "2004.02.19.03.02.39",
+      "score": 0.66135,
+      "is_anomaly": true,
+      "mean_rms": 0.158685,
+      "max_kurtosis": 3.4463
+    },
+    {
+      "index": 966,
+      "file_name": "2004.02.19.03.32.39",
+      "score": 0.70857,
+      "is_anomaly": true,
+      "mean_rms": 0.185594,
+      "max_kurtosis": 3.1737
+    },
+    {
+      "index": 969,
+      "file_name": "2004.02.19.04.02.39",
+      "score": 0.72342,
+      "is_anomaly": true,
+      "mean_rms": 0.187244,
+      "max_kurtosis": 4.5961
+    },
+    {
+      "index": 972,
+      "file_name": "2004.02.19.04.32.39",
+      "score": 0.73786,
+      "is_anomaly": true,
+      "mean_rms": 0.215404,
+      "max_kurtosis": 5.7108
+    },
+    {
+      "index": 975,
+      "file_name": "2004.02.19.05.02.39",
+      "score": 0.75121,
+      "is_anomaly": true,
+      "mean_rms": 0.291009,
+      "max_kurtosis": 17.11
+    },
+    {
+      "index": 978,
+      "file_name": "2004.02.19.05.32.39",
+      "score": 0.72311,
+      "is_anomaly": true,
+      "mean_rms": 0.211621,
+      "max_kurtosis": 3.4689
+    },
+    {
+      "index": 981,
+      "file_name": "2004.02.19.06.02.39",
+      "score": 0.73667,
+      "is_anomaly": true,
+      "mean_rms": 0.248866,
+      "max_kurtosis": 7.8918
+    }
+  ],
+  "trained_at": "2026-12-23T08:34:56.908188Z"
+}

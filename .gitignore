@@ -1,0 +1,13 @@
+# Industrial Digital Twin
+backend/datasets/
+backend/.env
+frontend/.env
+frontend/.env.local
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+dist/
