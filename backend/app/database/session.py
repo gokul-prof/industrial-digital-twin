@@ -1,3 +1,4 @@
+
 from sqlalchemy import create_engine
 from sqlalchemy.orm import DeclarativeBase, sessionmaker
 
@@ -8,8 +9,18 @@ class Base(DeclarativeBase):
     pass
 
 
-engine = create_engine(get_settings().db_url(), pool_pre_ping=True, pool_recycle=1800)
-SessionLocal = sessionmaker(bind=engine, expire_on_commit=False)
+settings = get_settings()
+
+engine = create_engine(
+    settings.db_url(),
+    pool_pre_ping=True,
+    pool_recycle=1800,
+)
+
+SessionLocal = sessionmaker(
+    bind=engine,
+    expire_on_commit=False
+)
 
 
 def get_db():
